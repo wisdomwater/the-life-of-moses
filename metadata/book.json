@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "the-life-of-moses",
+  "workType": "adaptation",
+  "title": "The Life of Moses",
+  "subtitle": "A Devotional Adaptation on the Soul's Endless Journey into God",
+  "author": "Michael Collins",
+  "sourceAuthors": [
+    "Gregory of Nyssa"
+  ],
+  "sourceWorks": [
+    {
+      "title": "The Life of Moses (De vita Moysis)",
+      "authors": [
+        "Gregory of Nyssa"
+      ],
+      "edition": "Greek text with parallel Latin translation in J.-P. Migne, Patrologia Graeca, volume 44, columns 297-430; nineteenth-century edition.",
+      "provenance": "Research-selected public-domain comparison reference: https://archive.org/download/patrologiaecursu44mignuoft/patrologiaecursu44mignuoft.pdf. Item record: https://archive.org/details/patrologiaecursu44mignuoft. The same historical scan is identified as public domain by https://commons.wikimedia.org/wiki/File:Patrologia_Graeca_Vol._044.pdf, which lists Greek and Latin, not English. This is the full volume, not an English translation or a standalone extract. The exact edition originally used by Michael Collins remains unconfirmed. Readily available English PDFs checked during research reproduce the Abraham J. Malherbe and Everett Ferguson translation with a 1978 Paulist Press copyright notice; they are not established as public domain. The modern devotional readings and opening aphorisms express Collins’s interpretation rather than verbatim quotations from Gregory. The daily sequence and breath prayers are modern arrangements. Historical source status does not establish publication or full-text website eligibility for the modern adaptation."
+    }
+  ],
+  "summary": "Moses’ journey from Egypt through the wilderness and up the mountain becomes an invitation to freedom, prayer, humility, and endless growth in divine love. Modern devotional reflections and breath prayers draw on Gregory of Nyssa’s spiritual reading of Scripture.",
+  "description": "Michael Collins draws on Gregory of Nyssa’s Life of Moses to explore the soul’s continuing journey toward God. Egypt, the Red Sea, manna, Sinai’s holy darkness, the tabernacle, and the promised land become images of freedom from fear, daily trust, purification, mystery, and communion with Christ. Later reflections consider envy, pride, temptation, faithful service, and friendship with God. Each existing daily selection keeps its opening aphorism, meditation, and inhale/exhale breath prayer together, framed by a personal preface and epilogue. The central invitation is continual growth into an inexhaustible divine goodness rather than spiritual achievement or final mastery. This is a contemporary devotional interpretation, not a scholarly translation or a collection of verbatim historical quotations.",
+  "keywords": [
+    "Gregory of Nyssa",
+    "Life of Moses",
+    "endless spiritual growth",
+    "epektasis",
+    "holy darkness",
+    "Christian contemplation",
+    "breath prayer"
+  ],
+  "themes": [
+    "spiritual-growth",
+    "prayer",
+    "freedom",
+    "trust",
+    "humility",
+    "divine-presence",
+    "love"
+  ],
+  "traditions": [
+    "Early Christianity",
+    "Christian contemplation"
+  ],
+  "language": "en",
+  "cover": {
+    "front": "artwork/cover.png"
+  },
+  "publication": {
+    "status": "unverified",
+    "edition": null,
+    "publishedAt": null,
+    "freeWebEligibleAt": null,
+    "rightsStatus": "unresolved",
+    "metadataReview": "pending"
+  },
+  "links": {
+    "github": "https://github.com/wisdomwater/the-life-of-moses",
+    "amazon": "https://www.amazon.com/dp/B0HFFS1YNS"
+  },
+  "formats": [
+    "pdf",
+    "paperback",
+    "epub",
+    "docx",
+    "md"
+  ]
+}

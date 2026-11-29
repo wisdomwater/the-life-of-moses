@@ -1,0 +1,1071 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "preface": {
+      "contentId": "preface",
+      "summary": "Michael Collins describes discovering Gregory as a companion for Christian contemplation. The preface introduces Moses as a map of freedom, prayer, and the soul’s continual growth into divine goodness.",
+      "keywords": [
+        "Preface",
+        "Gregory of Nyssa",
+        "prayer"
+      ],
+      "themes": [
+        "prayer",
+        "hope",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 4
+    },
+    "day-001": {
+      "contentId": "day-001",
+      "summary": "Perfection becomes continual growth rather than a finish line. Forgiveness, prayer, and surrender open a heart to divine goodness that cannot be exhausted.",
+      "keywords": [
+        "The Journey Without End",
+        "Gregory of Nyssa",
+        "spiritual growth"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "day-002": {
+      "contentId": "day-002",
+      "summary": "Moses’ protection and upbringing introduce the question of belonging. The soul is invited to leave identities shaped by fear for a deeper home in God.",
+      "keywords": [
+        "Choosing Your True Home",
+        "Gregory of Nyssa",
+        "freedom"
+      ],
+      "themes": [
+        "freedom",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "day-003": {
+      "contentId": "day-003",
+      "summary": "The burning bush reveals a presence that transforms without destroying. Removing sandals becomes an image of reverent surrender before a holy encounter.",
+      "keywords": [
+        "Remove Your Sandals",
+        "Gregory of Nyssa",
+        "surrender"
+      ],
+      "themes": [
+        "surrender",
+        "divine-presence"
+      ],
+      "readingMinutes": 2
+    },
+    "day-004": {
+      "contentId": "day-004",
+      "summary": "The sea and the pursuing army leave no visible escape. Trust takes a step toward a path that fear cannot yet imagine.",
+      "keywords": [
+        "The God Who Makes a Way",
+        "Gregory of Nyssa",
+        "trust"
+      ],
+      "themes": [
+        "trust",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "day-005": {
+      "contentId": "day-005",
+      "summary": "Manna and water from the rock teach daily dependence. The wilderness invites a heart to receive what it cannot secure by strength alone.",
+      "keywords": [
+        "Bread for Today",
+        "Gregory of Nyssa",
+        "trust"
+      ],
+      "themes": [
+        "trust",
+        "grace"
+      ],
+      "readingMinutes": 3
+    },
+    "day-006": {
+      "contentId": "day-006",
+      "summary": "Sinai’s darkness opens a mystery larger than understanding. Reverence leads beyond the need to contain God within familiar explanations.",
+      "keywords": [
+        "Into the Holy Darkness",
+        "Gregory of Nyssa",
+        "uncertainty"
+      ],
+      "themes": [
+        "uncertainty",
+        "prayer"
+      ],
+      "readingMinutes": 3
+    },
+    "day-007": {
+      "contentId": "day-007",
+      "summary": "The sanctuary seen on the mountain becomes a pattern for earthly life. Prayer calls for love made visible rather than withdrawal from responsibility.",
+      "keywords": [
+        "Build What You Have Seen",
+        "Gregory of Nyssa",
+        "prayer"
+      ],
+      "themes": [
+        "prayer",
+        "ordinary-life"
+      ],
+      "readingMinutes": 2
+    },
+    "day-008": {
+      "contentId": "day-008",
+      "summary": "The golden calf exposes impatience with what cannot be controlled. The meditation asks which preferred images make God small enough to manage.",
+      "keywords": [
+        "When We Fashion Lesser Gods",
+        "Gregory of Nyssa",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-009": {
+      "contentId": "day-009",
+      "summary": "The wilderness reveals recurring desires, while Moses continues interceding. The lifted serpent points the devotional gaze toward Christ and healing.",
+      "keywords": [
+        "The Serpent Lifted Up",
+        "Gregory of Nyssa",
+        "mercy"
+      ],
+      "themes": [
+        "mercy",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "day-010": {
+      "contentId": "day-010",
+      "summary": "The royal road pictures steadfast love amid tempting shortcuts. Following Christ calls for a balance that resists fear, distraction, and self-confidence.",
+      "keywords": [
+        "The Royal Road",
+        "Gregory of Nyssa",
+        "perseverance"
+      ],
+      "themes": [
+        "perseverance",
+        "attention"
+      ],
+      "readingMinutes": 3
+    },
+    "day-011": {
+      "contentId": "day-011",
+      "summary": "Moses’ threatened beginning becomes an invitation to consider ongoing choices. A soul’s future is not reduced to its wounds, family, or past.",
+      "keywords": [
+        "Becoming Who You Choose to Be",
+        "Gregory of Nyssa",
+        "freedom"
+      ],
+      "themes": [
+        "freedom",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "day-012": {
+      "contentId": "day-012",
+      "summary": "The infant’s ark becomes an image of practices that sustain a soul amid uncertain currents. The meditation asks what carries attention through a restless world.",
+      "keywords": [
+        "The Ark That Carries You",
+        "Gregory of Nyssa",
+        "prayer"
+      ],
+      "themes": [
+        "prayer",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "day-013": {
+      "contentId": "day-013",
+      "summary": "Learning in Egypt is welcomed without mistaking knowledge for spiritual life. Humility, compassion, and truth guide the choice of a deeper homeland.",
+      "keywords": [
+        "Choosing Your True Homeland",
+        "Gregory of Nyssa",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "attention"
+      ],
+      "readingMinutes": 2
+    },
+    "day-014": {
+      "contentId": "day-014",
+      "summary": "The burning bush is encountered after quiet years in the wilderness. Stillness and surrendered assumptions make room for divine light within ordinary life.",
+      "keywords": [
+        "Take Off Your Sandals",
+        "Gregory of Nyssa",
+        "attention"
+      ],
+      "themes": [
+        "attention",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-015": {
+      "contentId": "day-015",
+      "summary": "Created achievements cannot bear the weight of ultimate hope. Moses’ encounter with the One who is invites reliance on an enduring source of life.",
+      "keywords": [
+        "Learning What Truly Is",
+        "Gregory of Nyssa",
+        "trust"
+      ],
+      "themes": [
+        "trust",
+        "divine-presence"
+      ],
+      "readingMinutes": 2
+    },
+    "day-016": {
+      "contentId": "day-016",
+      "summary": "The rod and the transformed hand are read as signs pointing toward Christ. Divine strength enters a wounded condition to overcome what enslaves it.",
+      "keywords": [
+        "The Rod of Faith",
+        "Gregory of Nyssa",
+        "hope"
+      ],
+      "themes": [
+        "hope",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "day-017": {
+      "contentId": "day-017",
+      "summary": "Aaron’s peaceful greeting contrasts with earlier conflict. The meditation considers inner voices and the help received when the soul returns from silence differently.",
+      "keywords": [
+        "Help Comes to Meet You",
+        "Gregory of Nyssa",
+        "community"
+      ],
+      "themes": [
+        "community",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "day-018": {
+      "contentId": "day-018",
+      "summary": "The promise of freedom initially brings heavier burdens. Prepared through prayer, a soul learns not to mistake resistance for the failure of its calling.",
+      "keywords": [
+        "The Cost of Freedom",
+        "Gregory of Nyssa",
+        "perseverance"
+      ],
+      "themes": [
+        "perseverance",
+        "freedom"
+      ],
+      "readingMinutes": 2
+    },
+    "day-019": {
+      "contentId": "day-019",
+      "summary": "The same miracle meets different responses in Israel and Egypt. The heart’s reception becomes a question of openness rather than changing divine goodness.",
+      "keywords": [
+        "The Same River, Different Hearts",
+        "Gregory of Nyssa",
+        "attention"
+      ],
+      "themes": [
+        "attention",
+        "humility"
+      ],
+      "readingMinutes": 2
+    },
+    "day-020": {
+      "contentId": "day-020",
+      "summary": "Frogs filling a house picture unchecked desires spreading through the heart. Repeated attention and hidden habits shape the atmosphere of an inner life.",
+      "keywords": [
+        "What Lives in the House",
+        "Gregory of Nyssa",
+        "attention"
+      ],
+      "themes": [
+        "attention",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "day-021": {
+      "contentId": "day-021",
+      "summary": "Wax and clay receive the same sun differently. Pharaoh becomes a mirror for the freedom to soften or resist rather than a model of arbitrary divine rejection.",
+      "keywords": [
+        "The Heart That Chooses",
+        "Gregory of Nyssa",
+        "freedom"
+      ],
+      "themes": [
+        "freedom",
+        "humility"
+      ],
+      "readingMinutes": 2
+    },
+    "day-022": {
+      "contentId": "day-022",
+      "summary": "The multiplying plague pictures passions that become familiar through repetition. Moses’ outstretched hands direct the meditation toward deliverance through Christ.",
+      "keywords": [
+        "The Hands Stretched Wide",
+        "Gregory of Nyssa",
+        "freedom"
+      ],
+      "themes": [
+        "freedom",
+        "prayer"
+      ],
+      "readingMinutes": 2
+    },
+    "day-023": {
+      "contentId": "day-023",
+      "summary": "Egypt’s darkness becomes an image of refusing available light. The reading invites an open response to divine love rather than a belief in selective care.",
+      "keywords": [
+        "Choosing the Light",
+        "Gregory of Nyssa",
+        "attention"
+      ],
+      "themes": [
+        "attention",
+        "divine-presence"
+      ],
+      "readingMinutes": 2
+    },
+    "day-024": {
+      "contentId": "day-024",
+      "summary": "The troubling firstborn episode is read allegorically as confronting harmful beginnings. Small resentments and entertained temptations are addressed before becoming captivity.",
+      "keywords": [
+        "Crush the First Seed",
+        "Gregory of Nyssa",
+        "attention"
+      ],
+      "themes": [
+        "attention",
+        "freedom"
+      ],
+      "readingMinutes": 2
+    },
+    "day-025": {
+      "contentId": "day-025",
+      "summary": "The Passover meal nourishes travelers ready to leave. Receiving Christ becomes preparation for movement rather than permission to settle into complacency.",
+      "keywords": [
+        "Travel Light",
+        "Gregory of Nyssa",
+        "surrender"
+      ],
+      "themes": [
+        "surrender",
+        "perseverance"
+      ],
+      "readingMinutes": 2
+    },
+    "day-026": {
+      "contentId": "day-026",
+      "summary": "The Passover’s unbroken bones and remaining food offer an image of reverence. What is clear can be lived without forcing an explanation of every mystery.",
+      "keywords": [
+        "Leave Some Mysteries to the Fire",
+        "Gregory of Nyssa",
+        "uncertainty"
+      ],
+      "themes": [
+        "uncertainty",
+        "humility"
+      ],
+      "readingMinutes": 2
+    },
+    "day-027": {
+      "contentId": "day-027",
+      "summary": "Egypt’s gold can be dedicated to a new purpose after bondage ends. Learning and beauty from beyond familiar boundaries are welcomed in service of love.",
+      "keywords": [
+        "Carry Egypt's Gold into the Sanctuary",
+        "Gregory of Nyssa",
+        "attention"
+      ],
+      "themes": [
+        "attention",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "day-028": {
+      "contentId": "day-028",
+      "summary": "Pharaoh’s pursuit continues after Israel has begun its journey. The cloud offers an image of guidance when fear returns and the way seems blocked.",
+      "keywords": [
+        "Follow the Cloud",
+        "Gregory of Nyssa",
+        "trust"
+      ],
+      "themes": [
+        "trust",
+        "perseverance"
+      ],
+      "readingMinutes": 2
+    },
+    "day-029": {
+      "contentId": "day-029",
+      "summary": "The sea crossing marks a break with captivity rather than a new way to manage it. The meditation connects deliverance with a life no longer defined by chains.",
+      "keywords": [
+        "Leave Egypt Beneath the Waters",
+        "Gregory of Nyssa",
+        "freedom"
+      ],
+      "themes": [
+        "freedom",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "day-030": {
+      "contentId": "day-030",
+      "summary": "Bitter water follows the first celebration of escape. The meditation makes room for discouragement while new freedom has not yet become familiar joy.",
+      "keywords": [
+        "When Bitter Waters Become Sweet",
+        "Gregory of Nyssa",
+        "perseverance"
+      ],
+      "themes": [
+        "perseverance",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "day-031": {
+      "contentId": "day-031",
+      "summary": "Springs and palms interrupt the wilderness with rest. Scripture, companionship, and ordinary encouragement can renew a weary soul without ending its journey.",
+      "keywords": [
+        "Rest Along the Way",
+        "Gregory of Nyssa",
+        "rest"
+      ],
+      "themes": [
+        "rest",
+        "community"
+      ],
+      "readingMinutes": 2
+    },
+    "day-032": {
+      "contentId": "day-032",
+      "summary": "Manna appears when provisions from Egypt are exhausted. Old sources of satisfaction loosen their hold, opening appetite for a nourishment received as gift.",
+      "keywords": [
+        "The Bread That Becomes What You Need",
+        "Gregory of Nyssa",
+        "surrender"
+      ],
+      "themes": [
+        "surrender",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "day-033": {
+      "contentId": "day-033",
+      "summary": "Gathering manna teaches sufficiency rather than accumulation. Daily trust challenges the urge to measure security by what can be stored or possessed.",
+      "keywords": [
+        "Enough for Today",
+        "Gregory of Nyssa",
+        "trust"
+      ],
+      "themes": [
+        "trust",
+        "freedom"
+      ],
+      "readingMinutes": 2
+    },
+    "day-034": {
+      "contentId": "day-034",
+      "summary": "Manna preserved for the Sabbath becomes a window into preparation for deeper rest. Ordinary choices are pictured as seeds of a continuing communion.",
+      "keywords": [
+        "Preparing for the Eternal Sabbath",
+        "Gregory of Nyssa",
+        "rest"
+      ],
+      "themes": [
+        "rest",
+        "ordinary-life"
+      ],
+      "readingMinutes": 2
+    },
+    "day-035": {
+      "contentId": "day-035",
+      "summary": "Initial deliverance grows into participation in the struggle against fear and resentment. Christ leads a courage formed by grace rather than self-reliance.",
+      "keywords": [
+        "Learning to Stand and Fight",
+        "Gregory of Nyssa",
+        "perseverance"
+      ],
+      "themes": [
+        "perseverance",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "day-036": {
+      "contentId": "day-036",
+      "summary": "Moses’ lifted hands draw the gaze beyond outward action. The meditation connects perseverance with attention to Christ rather than trust in appearances alone.",
+      "keywords": [
+        "Lift Your Eyes to the Cross",
+        "Gregory of Nyssa",
+        "attention"
+      ],
+      "themes": [
+        "attention",
+        "prayer"
+      ],
+      "readingMinutes": 2
+    },
+    "day-037": {
+      "contentId": "day-037",
+      "summary": "The mountain follows many earlier stages of preparation. Trials, nourishment, and small acts of trust contribute to a growth that need not be hurried.",
+      "keywords": [
+        "The Mountain Calls Those Who Keep Climbing",
+        "Gregory of Nyssa",
+        "perseverance"
+      ],
+      "themes": [
+        "perseverance",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "day-038": {
+      "contentId": "day-038",
+      "summary": "Washed garments picture outward habits that reveal the inner heart. Prayer is joined with honest conduct in words, relationships, and daily choices.",
+      "keywords": [
+        "Wash Your Garments",
+        "Gregory of Nyssa",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "ordinary-life"
+      ],
+      "readingMinutes": 2
+    },
+    "day-039": {
+      "contentId": "day-039",
+      "summary": "The growing trumpet sound pictures a clearer hearing of love. A heart shaped by grace becomes more attentive to a call already present.",
+      "keywords": [
+        "Hearing the Trumpet",
+        "Gregory of Nyssa",
+        "attention"
+      ],
+      "themes": [
+        "attention",
+        "divine-presence"
+      ],
+      "readingMinutes": 2
+    },
+    "day-040": {
+      "contentId": "day-040",
+      "summary": "Early clarity gives way to a darkness understood as mystery rather than abandonment. The soul is invited beyond possession of an explanation into trust.",
+      "keywords": [
+        "Into the Luminous Darkness",
+        "Gregory of Nyssa",
+        "uncertainty"
+      ],
+      "themes": [
+        "uncertainty",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "day-041": {
+      "contentId": "day-041",
+      "summary": "No image, definition, or preferred idea can contain the Infinite. The meditation asks how even cherished concepts can become idols of control.",
+      "keywords": [
+        "No Image Can Contain Him",
+        "Gregory of Nyssa",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "day-042": {
+      "contentId": "day-042",
+      "summary": "The heavenly tabernacle lies beyond what once seemed an arrival. Each stage opens into another invitation rather than completing communion with God.",
+      "keywords": [
+        "The Tabernacle Not Made with Hands",
+        "Gregory of Nyssa",
+        "spiritual growth"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "prayer"
+      ],
+      "readingMinutes": 2
+    },
+    "day-043": {
+      "contentId": "day-043",
+      "summary": "The sanctuary’s vessels and beauty point beyond their material forms. The devotional reading receives Christ as the living fulfillment of the tabernacle.",
+      "keywords": [
+        "Christ, the Living Tabernacle",
+        "Gregory of Nyssa",
+        "divine presence"
+      ],
+      "themes": [
+        "divine-presence",
+        "prayer"
+      ],
+      "readingMinutes": 2
+    },
+    "day-044": {
+      "contentId": "day-044",
+      "summary": "The veil marks a reality that cannot be exhausted by understanding. Unanswered questions leave room for another depth of communion rather than spiritual defeat.",
+      "keywords": [
+        "Hidden Beyond the Veil",
+        "Gregory of Nyssa",
+        "uncertainty"
+      ],
+      "themes": [
+        "uncertainty",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "day-045": {
+      "contentId": "day-045",
+      "summary": "The lighted sanctuary pictures a creation sustained by love. Unseen help and surrounding grace challenge the assumption that spiritual growth is solitary.",
+      "keywords": [
+        "The Light That Raises the Soul",
+        "Gregory of Nyssa",
+        "grace"
+      ],
+      "themes": [
+        "grace",
+        "community"
+      ],
+      "readingMinutes": 2
+    },
+    "day-046": {
+      "contentId": "day-046",
+      "summary": "The tabernacle becomes an image of people gathered into a living house. Each surrendered life contributes to a shared dwelling of divine presence.",
+      "keywords": [
+        "Living Stones in the House of Christ",
+        "Gregory of Nyssa",
+        "community"
+      ],
+      "themes": [
+        "community",
+        "divine-presence"
+      ],
+      "readingMinutes": 2
+    },
+    "day-047": {
+      "contentId": "day-047",
+      "summary": "Incense pictures gratitude, mercy, and hidden surrender throughout the day. Worship moves beyond spoken prayer into the continuing shape of a life.",
+      "keywords": [
+        "The Fragrance of a Holy Life",
+        "Gregory of Nyssa",
+        "gratitude"
+      ],
+      "themes": [
+        "gratitude",
+        "ordinary-life"
+      ],
+      "readingMinutes": 2
+    },
+    "day-048": {
+      "contentId": "day-048",
+      "summary": "The Holy of Holies invites reverent love at the limits of explanation. Faith learns to inhabit mystery without reducing it to a possession.",
+      "keywords": [
+        "Beyond the Veil",
+        "Gregory of Nyssa",
+        "uncertainty"
+      ],
+      "themes": [
+        "uncertainty",
+        "prayer"
+      ],
+      "readingMinutes": 2
+    },
+    "day-049": {
+      "contentId": "day-049",
+      "summary": "Priestly garments become images of beauty formed within. Transformed character is valued above polishing an appearance that others can admire.",
+      "keywords": [
+        "Clothed in the Soul's True Beauty",
+        "Gregory of Nyssa",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "day-050": {
+      "contentId": "day-050",
+      "summary": "Bells and pomegranates join a clear confession with living fruit. Faithful speech and loving character are invited to become a single testimony.",
+      "keywords": [
+        "Faith That Rings True",
+        "Gregory of Nyssa",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "ordinary-life"
+      ],
+      "readingMinutes": 2
+    },
+    "day-051": {
+      "contentId": "day-051",
+      "summary": "Precious stones and varied colors picture inherited witness and many virtues. The soul receives strength through others while learning a balanced faithfulness.",
+      "keywords": [
+        "Steadfast in Every Direction",
+        "Gregory of Nyssa",
+        "community"
+      ],
+      "themes": [
+        "community",
+        "perseverance"
+      ],
+      "readingMinutes": 2
+    },
+    "day-052": {
+      "contentId": "day-052",
+      "summary": "Broken tablets and the golden calf expose the wish for a controllable god. The meditation invites release from idols that once appeared powerful.",
+      "keywords": [
+        "Drink the Dust of Your Idols",
+        "Gregory of Nyssa",
+        "freedom"
+      ],
+      "themes": [
+        "freedom",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-053": {
+      "contentId": "day-053",
+      "summary": "The sword in Israel’s camp is turned inward through allegorical interpretation. Pride, fear, and bitterness become the enemies challenged within the soul.",
+      "keywords": [
+        "The Sword Within",
+        "Gregory of Nyssa",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "freedom"
+      ],
+      "readingMinutes": 2
+    },
+    "day-054": {
+      "contentId": "day-054",
+      "summary": "New tablets bear divine writing after the first are shattered. The image offers hope that a damaged heart can again reveal its intended likeness.",
+      "keywords": [
+        "The Heart Written by God",
+        "Gregory of Nyssa",
+        "grace"
+      ],
+      "themes": [
+        "grace",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "day-055": {
+      "contentId": "day-055",
+      "summary": "Moses asks for glory after already knowing divine friendship. Continuing desire is welcomed as an expanding capacity for love rather than evidence of failure.",
+      "keywords": [
+        "Holy Dissatisfaction",
+        "Gregory of Nyssa",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "day-056": {
+      "contentId": "day-056",
+      "summary": "Each stage of Moses’ life opens another step. The meditation releases the expectation that spiritual maturity should exhaust the need to grow.",
+      "keywords": [
+        "Always Another Step",
+        "Gregory of Nyssa",
+        "perseverance"
+      ],
+      "themes": [
+        "perseverance",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "day-057": {
+      "contentId": "day-057",
+      "summary": "Seeing God’s back points toward following rather than containing the Infinite. A mystery beyond thought is received as an opening, not a barrier.",
+      "keywords": [
+        "Seeing the Back of God",
+        "Gregory of Nyssa",
+        "uncertainty"
+      ],
+      "themes": [
+        "uncertainty",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "day-058": {
+      "contentId": "day-058",
+      "summary": "Desire for divine goodness grows through receiving it. Longing after prayer becomes a participation in love rather than proof of withheld presence.",
+      "keywords": [
+        "The Desire That Grows",
+        "Gregory of Nyssa",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "prayer"
+      ],
+      "readingMinutes": 2
+    },
+    "day-059": {
+      "contentId": "day-059",
+      "summary": "Standing on the rock and continuing to ascend are held together. Steady faithfulness in Christ becomes a firmer ground than changing mood or excitement.",
+      "keywords": [
+        "Standing on the Rock",
+        "Gregory of Nyssa",
+        "perseverance"
+      ],
+      "themes": [
+        "perseverance",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "day-060": {
+      "contentId": "day-060",
+      "summary": "Moses sees the trace of a presence passing ahead. Following Christ in mercy and self-giving becomes a way of knowing beyond detached examination.",
+      "keywords": [
+        "Follow the One Who Passes By",
+        "Gregory of Nyssa",
+        "mercy"
+      ],
+      "themes": [
+        "mercy",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-061": {
+      "contentId": "day-061",
+      "summary": "Envy turns another person’s good into a private grievance. Moses’ response invites a life rooted deeply enough in Christ to answer injury with mercy.",
+      "keywords": [
+        "Beyond the Reach of Envy",
+        "Gregory of Nyssa",
+        "mercy"
+      ],
+      "themes": [
+        "mercy",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "day-062": {
+      "contentId": "day-062",
+      "summary": "Reports of fear compete with the promise of a freer country. Remembering Egypt honestly helps the heart resist nostalgia for the life that enslaved it.",
+      "keywords": [
+        "Trust the Better Report",
+        "Gregory of Nyssa",
+        "hope"
+      ],
+      "themes": [
+        "hope",
+        "freedom"
+      ],
+      "readingMinutes": 2
+    },
+    "day-063": {
+      "contentId": "day-063",
+      "summary": "Grapes suspended on wood become a Christ-centered image of promise. A foretaste of inheritance is offered while the travelers are still on the way.",
+      "keywords": [
+        "The Grapes Upon the Wood",
+        "Gregory of Nyssa",
+        "hope"
+      ],
+      "themes": [
+        "hope",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "day-064": {
+      "contentId": "day-064",
+      "summary": "Wandering desire need not mean starting from nothing. Returning to the rock becomes an image of repentance as renewed reception of an enduring grace.",
+      "keywords": [
+        "Return to the Rock",
+        "Gregory of Nyssa",
+        "mercy"
+      ],
+      "themes": [
+        "mercy",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "day-065": {
+      "contentId": "day-065",
+      "summary": "Serpents picture desires that drain the life they promise. The lifted sign turns attention toward Christ rather than an isolated struggle for self-mastery.",
+      "keywords": [
+        "Lift Your Eyes",
+        "Gregory of Nyssa",
+        "attention"
+      ],
+      "themes": [
+        "attention",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "day-066": {
+      "contentId": "day-066",
+      "summary": "After obvious temptations weaken, pride can quietly admire its own progress. Humility receives growth as grace instead of turning it into entitlement.",
+      "keywords": [
+        "The Hidden Cliff of Pride",
+        "Gregory of Nyssa",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "day-067": {
+      "contentId": "day-067",
+      "summary": "Aaron’s dead rod bears living fruit without being made fruitful by ambition. Vocation is tested through received life rather than seized importance.",
+      "keywords": [
+        "The Fruit of the Living Rod",
+        "Gregory of Nyssa",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "day-068": {
+      "contentId": "day-068",
+      "summary": "The royal way avoids the cliffs of opposing extremes. Intensity alone is distinguished from a balanced, steady participation in the road of love.",
+      "keywords": [
+        "The Royal Way",
+        "Gregory of Nyssa",
+        "perseverance"
+      ],
+      "themes": [
+        "perseverance",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "day-069": {
+      "contentId": "day-069",
+      "summary": "A temptation resisted through force can return through attractive desire. Watchfulness attends to ordinary pleasures without assuming earlier victories end the struggle.",
+      "keywords": [
+        "The Ambush of Pleasure",
+        "Gregory of Nyssa",
+        "attention"
+      ],
+      "themes": [
+        "attention",
+        "perseverance"
+      ],
+      "readingMinutes": 2
+    },
+    "day-070": {
+      "contentId": "day-070",
+      "summary": "Balaam’s attempted curse becomes blessing. The meditation invites trust that slander cannot define a life whose deeper reality is shaped by divine love.",
+      "keywords": [
+        "Blessed Beyond Every Curse",
+        "Gregory of Nyssa",
+        "trust"
+      ],
+      "themes": [
+        "trust",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "day-071": {
+      "contentId": "day-071",
+      "summary": "Perfection is described as continuing to grow into inexhaustible goodness. Letting go of flawless performance opens room for renewed vitality rather than pride or despair.",
+      "keywords": [
+        "Perfection Without End",
+        "Gregory of Nyssa",
+        "spiritual growth"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "day-073": {
+      "contentId": "day-073",
+      "summary": "The journey becomes an image of a life shaped by divine craftsmanship. Trials, forgiveness, and returning after failure contribute to a likeness slowly revealed.",
+      "keywords": [
+        "Sculpting the Soul",
+        "Gregory of Nyssa",
+        "spiritual growth"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "day-074": {
+      "contentId": "day-074",
+      "summary": "Moses’ service and friendship are held together rather than opposed. Communion with God becomes a deeper desire than religious success or distant obedience.",
+      "keywords": [
+        "The Friend of God",
+        "Gregory of Nyssa",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "divine-presence"
+      ],
+      "readingMinutes": 2
+    },
+    "day-075": {
+      "contentId": "day-075",
+      "summary": "The final ascent opens another beginning rather than a completed achievement. Continuing longing becomes an invitation into a communion whose love has no end.",
+      "keywords": [
+        "Ever Beginning",
+        "Gregory of Nyssa",
+        "hope"
+      ],
+      "themes": [
+        "hope",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "epilogue": {
+      "contentId": "epilogue",
+      "summary": "The closing reflection invites continued prayer, forgiveness, wonder, and growth. Friendship with God and an undimmed capacity to love replace the expectation of a final spiritual finish line.",
+      "keywords": [
+        "Epilogue",
+        "Gregory of Nyssa",
+        "prayer"
+      ],
+      "themes": [
+        "prayer",
+        "perseverance",
+        "love"
+      ],
+      "readingMinutes": 3
+    }
+  }
+}
